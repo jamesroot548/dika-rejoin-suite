@@ -1,7 +1,7 @@
 {
-    "version": "2.6.0",
+    "version": "2.6.1",
     "release_date": "2026-11-30",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.0/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.1/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.0 W Service (wsrb.org) Cloud API & TrackStats Integration:\n- Dual Provider Support: Fitur AccountOps tetap utuh 100%, ditambah bar integrasi resmi W Service (wsrb.org/api/v1) di bawah panel AccountOps.\n- Sync Folder, Flagged Filter & Auto Cookie Export: Tarik semua akun per Folder W Service, deteksi status live/faceid/banned/captcha/dead, dan tarik cookie otomatis ke cache lokal (wservice_cache.json) dengan proteksi anti-429.\n- TrackStats Inventory Sync: Auto-deteksi game Adopt Me (/games) dan tarik snapshot inventory & stats bot cloud (/inventory/{game}/accounts & /accounts/{id}/inventory) langsung ke database target pet Dika Rejoin."
+    "changelog": "v2.6.1 Source Toggle (Enable/Disable Zeke WS, AccountOps, W Service) & Real-Time Updater:\n- Saklar ON/OFF per Sumber (Aktif): Tambahkan checkbox 'Aktif' di baris Zeke WS, AccountOps, dan W Service agar masing-masing sumber bisa dimatikan/diaktifkan bebas tanpa menghapus config atau cache, mencegah bentrok data.\n- Isolasi Inventory & Filter: Saat Zeke WS atau AccOps dimatikan, koneksi WS langsung diputus dan data/filter/cache-nya diabaikan total oleh tabel, scanner target pet, auto-unfriend, dan Rotator.\n- Real-time Auto Updater: Update.exe dan Cek Update kini memprioritaskan GitHub Contents API agar terbebas dari delay cache CDN 5 menit."
 }
