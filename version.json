@@ -1,7 +1,7 @@
 {
-    "version": "2.6.3",
+    "version": "2.6.4",
     "release_date": "2026-11-30",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.3/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.4/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.3 Ultra-Fast W Service TrackStats Scanner (~14s untuk 1.800+ Akun):\n- Ringkas 1.586+ request satu-per-satu menjadi Summary + Filter per Varian Target (?item=), mempercepat pemindaian TrackStats dari ~2-3 menit menjadi hanya ~14 detik untuk seluruh 1.815 akun.\n- Abaikan Pet Accessory (badge, wings, dll) agar tidak ikut terdeteksi sebagai target pet."
+    "changelog": "v2.6.4 Master Preflight Speed & Safety Update:\n- Cache Smart Bypass: Lewati jeda 2-3 detik & disk write saat semua akun dalam batch sudah tersimpan di preflight_cache.json (hemat ~1 menit pada 1.500+ akun) serta ringkas log cache hit per batch agar UI tetap responsif.\n- Anti False-<13 Rate-Limit Guard: Kegagalan HTTP 429/Timeout pada setting privateServerPrivacy tidak lagi salah menandai akun 13+ menjadi <13 atau meracuni cache; hanya penolakan eksplisit (HTTP 400) yang dikategorikan <13.\n- Dukungan W Service di Tahap 3 Auto-Unfriend: Label alasan dan sinkronisasi whitelist U13 kini mengenali akun W Service secara akurat."
 }
