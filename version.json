@@ -1,7 +1,7 @@
 {
-    "version": "2.6.5",
+    "version": "2.6.6",
     "release_date": "2026-12-01",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.5/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.6/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.5 Fix Error Code 524 & Auto-Detect Akun 'Unknown':\n- Auto-Whitelist Member VIP Server Bot: Sebelum Main meluncur (RequestFollowUser), suite otomatis memastikan seluruh akun Main terdaftar di izin Server Members (vip-servers/.../permissions) milik bot sehingga akun Main yang baru ditambahkan (seperti blockyrock782 & 13719) tidak lagi ditolak Error 524.\n- Perbaikan Preflight Tahap 2 Akun Main: Sertakan BrowserTrackerID dan cek HTTP 200 yang akurat saat menyetel privateServerPrivacy=AllUsers pada akun Main.\n- Anti-'Unknown' & Error 524 Guard di Webhook Auto-Detect: Resolusi nama akun dari PID, tutup proses secara bersih via _server_full_pids agar fast-skip berjalan instan, dan cegah entri 'Unknown' masuk ke bot_inventories.json."
+    "changelog": "v2.6.6 Fix Auto-Start Rotator saat Pet Ada (W Service & Filter Target Pet):\n- Perbaiki bug di mana Auto-Start Rotator tidak otomatis berjalan setelah W Service TrackStats selesai memindai pemilik pet (_restore_clones_on_startup) maupun saat menekan tombol 'PILIH SEMUA AKUN PEMILIK PET INI'.\n- Simpan perubahan status checkbox 'Auto-Start Rotator saat Pet Ada' secara langsung ke config.json."
 }
