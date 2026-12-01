@@ -1,7 +1,7 @@
 {
-    "version": "2.6.2",
+    "version": "2.6.3",
     "release_date": "2026-11-30",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.2/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.3/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.2 TrayGuard Cursor Fix:\n- Perbaikan Bug Kursor Ketarik ke Bawah: TrayGuard & Dika Rejoin kini mengenali proses SYSTEM/Elevated (seperti NVIDIA Container) ketika OpenProcess mengembalikan Access Denied (error 5) sehingga tidak lagi dianggap icon hantu mati.\n- Abaikan tombol toolbar tersembunyi (TBSTATE_HIDDEN) dan tambahkan cooldown 30 detik per koordinat agar kursor pengguna 100% aman dan tidak pernah tertarik terus-menerus."
+    "changelog": "v2.6.3 Ultra-Fast W Service TrackStats Scanner (~14s untuk 1.800+ Akun):\n- Ringkas 1.586+ request satu-per-satu menjadi Summary + Filter per Varian Target (?item=), mempercepat pemindaian TrackStats dari ~2-3 menit menjadi hanya ~14 detik untuk seluruh 1.815 akun.\n- Abaikan Pet Accessory (badge, wings, dll) agar tidak ikut terdeteksi sebagai target pet."
 }
