@@ -1,7 +1,7 @@
 {
-    "version": "2.6.4",
-    "release_date": "2026-11-30",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.4/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.5",
+    "release_date": "2026-12-01",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.5/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.4 Master Preflight Speed & Safety Update:\n- Cache Smart Bypass: Lewati jeda 2-3 detik & disk write saat semua akun dalam batch sudah tersimpan di preflight_cache.json (hemat ~1 menit pada 1.500+ akun) serta ringkas log cache hit per batch agar UI tetap responsif.\n- Anti False-<13 Rate-Limit Guard: Kegagalan HTTP 429/Timeout pada setting privateServerPrivacy tidak lagi salah menandai akun 13+ menjadi <13 atau meracuni cache; hanya penolakan eksplisit (HTTP 400) yang dikategorikan <13.\n- Dukungan W Service di Tahap 3 Auto-Unfriend: Label alasan dan sinkronisasi whitelist U13 kini mengenali akun W Service secara akurat."
+    "changelog": "v2.6.5 Fix Error Code 524 & Auto-Detect Akun 'Unknown':\n- Auto-Whitelist Member VIP Server Bot: Sebelum Main meluncur (RequestFollowUser), suite otomatis memastikan seluruh akun Main terdaftar di izin Server Members (vip-servers/.../permissions) milik bot sehingga akun Main yang baru ditambahkan (seperti blockyrock782 & 13719) tidak lagi ditolak Error 524.\n- Perbaikan Preflight Tahap 2 Akun Main: Sertakan BrowserTrackerID dan cek HTTP 200 yang akurat saat menyetel privateServerPrivacy=AllUsers pada akun Main.\n- Anti-'Unknown' & Error 524 Guard di Webhook Auto-Detect: Resolusi nama akun dari PID, tutup proses secara bersih via _server_full_pids agar fast-skip berjalan instan, dan cegah entri 'Unknown' masuk ke bot_inventories.json."
 }
