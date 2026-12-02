@@ -1,7 +1,7 @@
 {
-    "version": "2.6.6",
+    "version": "2.6.7",
     "release_date": "2026-12-01",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.6/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.7/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.6 Fix Auto-Start Rotator saat Pet Ada (W Service & Filter Target Pet):\n- Perbaiki bug di mana Auto-Start Rotator tidak otomatis berjalan setelah W Service TrackStats selesai memindai pemilik pet (_restore_clones_on_startup) maupun saat menekan tombol 'PILIH SEMUA AKUN PEMILIK PET INI'.\n- Simpan perubahan status checkbox 'Auto-Start Rotator saat Pet Ada' secara langsung ke config.json."
+    "changelog": "v2.6.7 Auto Re-Scan W Service Antar Siklus & Perbaikan Stealth Chrome Engine:\n- Tarik Ulang TrackStats W Service Otomatis di Akhir Siklus: Setelah keliling ke seluruh bot dan istirahat 30s, rotator kini memanggil _fetch_wservice_trackstats secara sinkron (termasuk di mode standby polling) serta membersihkan _filtered_inventory_cache agar tidak memutar ulang data inventori lama.\n- Retry & Chromium Fallback Stealth Chrome: Jika Chrome (channel='chrome') tertutup mendadak saat startup (Target page, context or browser has been closed), otomatis mencoba ulang via Chromium bawaan Playwright tanpa gagal di percobaan pertama."
 }
