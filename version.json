@@ -1,7 +1,7 @@
 {
-    "version": "2.6.7",
-    "release_date": "2026-12-01",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.7/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.8",
+    "release_date": "2026-12-03",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.8/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.7 Auto Re-Scan W Service Antar Siklus & Perbaikan Stealth Chrome Engine:\n- Tarik Ulang TrackStats W Service Otomatis di Akhir Siklus: Setelah keliling ke seluruh bot dan istirahat 30s, rotator kini memanggil _fetch_wservice_trackstats secara sinkron (termasuk di mode standby polling) serta membersihkan _filtered_inventory_cache agar tidak memutar ulang data inventori lama.\n- Retry & Chromium Fallback Stealth Chrome: Jika Chrome (channel='chrome') tertutup mendadak saat startup (Target page, context or browser has been closed), otomatis mencoba ulang via Chromium bawaan Playwright tanpa gagal di percobaan pertama."
+    "changelog": "v2.6.8 Fix False-Filter Pet W Service (Dragonfruit Fox, Pain au Chat, Chihuahua, Pinkypillar, dll):\n- Perbaiki bug di _parse_wservice_items_to_bot_inv di mana filter substring _ignore_words ('food', 'hat', 'pin') membuang pet resmi kategori 'Pet'/'pets/' hanya karena ID item mengandung 'food_pets_2026_dragonfruit_fox', 'pain_au_chat', atau 'what_the_fork_2026_chihuahua'.\n- Gunakan regex batas kata (word boundary) dan lewati filter kata terlarang untuk item berkategori Pet/Egg resmi.\n- Tambahkan pencocokan fleksibel tanpa spasi ('dragon fruit fox' <-> 'dragonfruit fox') di scanner W Service dan filter inventory."
 }
