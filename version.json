@@ -1,7 +1,7 @@
 {
-    "version": "2.6.8",
-    "release_date": "2026-12-03",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.8/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.9",
+    "release_date": "2026-12-04",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.9/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.8 Fix False-Filter Pet W Service (Dragonfruit Fox, Pain au Chat, Chihuahua, Pinkypillar, dll):\n- Perbaiki bug di _parse_wservice_items_to_bot_inv di mana filter substring _ignore_words ('food', 'hat', 'pin') membuang pet resmi kategori 'Pet'/'pets/' hanya karena ID item mengandung 'food_pets_2026_dragonfruit_fox', 'pain_au_chat', atau 'what_the_fork_2026_chihuahua'.\n- Gunakan regex batas kata (word boundary) dan lewati filter kata terlarang untuk item berkategori Pet/Egg resmi.\n- Tambahkan pencocokan fleksibel tanpa spasi ('dragon fruit fox' <-> 'dragonfruit fox') di scanner W Service dan filter inventory."
+    "changelog": "v2.6.9 Auto-Skip Akun Main Moderated/Banned & Rotasi Cookie Presence:\n- Auto-Filter Akun Main Banned/Moderated (403/401): _get_main_accounts_list kini memvalidasi cookie Main secara paralel dan otomatis melewati akun Main yang terkena Moderated/Expired tanpa menghasilkan Target '' kosong atau memblokir siklus.\n- Rotasi Cookie Otomatis di Presence & UID Lookup: _check_roblox_presence_batch dan _batch_precache_usernames tidak lagi bergantung pada 1 cookie Main pertama—otomatis beralih ke cookie Main sehat berikutnya (dan cadangan cookie bot aktif) bila terkena 403/401/429 agar bot in-game tidak lagi salah terbaca offline (0/707).\n- Perluasan scan kandidat in-game di _claim_next_ingame_bot hingga 400 akun teratas."
 }
