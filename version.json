@@ -1,7 +1,7 @@
 {
-    "version": "2.6.9",
-    "release_date": "2026-12-04",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.9/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.10",
+    "release_date": "2026-12-05",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.10/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.9 Auto-Skip Akun Main Moderated/Banned & Rotasi Cookie Presence:\n- Auto-Filter Akun Main Banned/Moderated (403/401): _get_main_accounts_list kini memvalidasi cookie Main secara paralel dan otomatis melewati akun Main yang terkena Moderated/Expired tanpa menghasilkan Target '' kosong atau memblokir siklus.\n- Rotasi Cookie Otomatis di Presence & UID Lookup: _check_roblox_presence_batch dan _batch_precache_usernames tidak lagi bergantung pada 1 cookie Main pertama—otomatis beralih ke cookie Main sehat berikutnya (dan cadangan cookie bot aktif) bila terkena 403/401/429 agar bot in-game tidak lagi salah terbaca offline (0/707).\n- Perluasan scan kandidat in-game di _claim_next_ingame_bot hingga 400 akun teratas."
+    "changelog": "v2.6.10 Fix Auto-Kick Freeze Saat Loading Save Adopt Me & Sinkron Roblox Version Potassium:\n- Auto-Kick Loading Save Freeze (Auto_Close_Kick.lua): Menambahkan is_adoptme_loading_save_active() di deteksi awal maupun di loop countdown agar timer Auto-Kick otomatis di-freeze selama layar Loading Save Adopt Me aktif (tidak lagi menendang sebelum save dimuat), sekaligus sinkron otomatis ke folder autoexec Potassium.\n- Fix WebView2Loader.dll & Versi Roblox Potassium: _find_roblox_executable dan _auto_optimize_weblauncher_config kini mengecek kelengkapan WebView2Loader.dll dan otomatis memilih build Roblox yang didukung Potassium (version-a6be0dc9d0dd480e / 0.749.0.7491426)."
 }
