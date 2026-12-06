@@ -1,7 +1,7 @@
 {
-    "version": "2.6.10",
-    "release_date": "2026-12-05",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.10/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.11",
+    "release_date": "2026-12-06",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.11/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.10 Fix Auto-Kick Freeze Saat Loading Save Adopt Me & Sinkron Roblox Version Potassium:\n- Auto-Kick Loading Save Freeze (Auto_Close_Kick.lua): Menambahkan is_adoptme_loading_save_active() di deteksi awal maupun di loop countdown agar timer Auto-Kick otomatis di-freeze selama layar Loading Save Adopt Me aktif (tidak lagi menendang sebelum save dimuat), sekaligus sinkron otomatis ke folder autoexec Potassium.\n- Fix WebView2Loader.dll & Versi Roblox Potassium: _find_roblox_executable dan _auto_optimize_weblauncher_config kini mengecek kelengkapan WebView2Loader.dll dan otomatis memilih build Roblox yang didukung Potassium (version-a6be0dc9d0dd480e / 0.749.0.7491426)."
+    "changelog": "v2.6.11 Auto-Heal WEAO RDD Launcher Config & Direct RobloxPlayerBeta Fallback:\n- Auto-Heal weblauncher configuration.json sebelum setiap launch: Mengisi dan menjaga client.roblox_path, client.versions_dir, client.bootstrapper_hash (version-a6be0dc9d0dd480e / 0.749.0.7491426), client.exploit_sync (Potassium), serta bootstrapper_enabled=false agar WEAO RDD Launcher tidak lagi gagal 'os error 2' / 'No Roblox client detected'.\n- Direct Fallback Launch: Jika protocol handler weblauncher gagal terbuka, _launch_pc_roblox otomatis fallback meluncurkan RobloxPlayerBeta.exe valid (lengkap WebView2Loader.dll & versi Potassium) secara langsung."
 }
