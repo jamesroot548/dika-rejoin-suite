@@ -1,7 +1,7 @@
 {
-    "version": "2.6.16",
-    "release_date": "2026-12-06",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.16/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.17",
+    "release_date": "2026-12-07",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.17/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.16 Skip Cepat Cookie 401 & Auto-Rotasi Proxy Putus (ERR_CONNECTION_CLOSED):\n- Skip Cepat HTTP 401: Jika cookie bot <13 sudah logout/expired (401) saat cek status atau API add, langsung dilewati tanpa membuka Chrome sia-sia.\n- Auto-Rotasi Proxy Putus di Chrome: Jika proxy residential terputus (net::ERR_CONNECTION_CLOSED / Timeout), proxy langsung masuk cooldown 90s dan sisa target otomatis diulang lewat proxy sehat berikutnya."
+    "changelog": "v2.6.17 Revert Penuh ke Engine Stabil v2.6.12 (Tanpa Proxy):\n- Mengembalikan seluruh alur Add Friend Bot <13, Stealth Chrome Engine, dan UI Tab 2 persis seperti v2.6.12 (menghapus fitur proxy/paralel v2.6.13-v2.6.16 agar cookie bot aman dari invalidasi region IP Roblox).\n- Seluruh perbaikan v2.6.10-v2.6.12 tetap aktif: Auto-Kick Freeze Loading Save Adopt Me, Auto-Heal WEAO RDD Launcher versi Potassium, dan Invite Private Server Bot <13."
 }
