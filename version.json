@@ -1,7 +1,7 @@
 {
-    "version": "2.6.15",
+    "version": "2.6.16",
     "release_date": "2026-12-06",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.15/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.16/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.15 Optimasi Proxy Residential Indonesia (Evomi Auto-HTTP, Hemat Bandwidth 80%, & Pengaman 401):\n- Auto-konversi proxy Evomi SOCKS5 (:1002) ke HTTP (:1000) otomatis di parser proxies.txt.\n- Pemblokiran aset berat (gambar/font/media non-captcha) di Stealth Chrome saat memakai proxy sehingga loading profil lewat proxy residential Indonesia jauh lebih cepat & hemat kuota bandwidth.\n- Atribut cookie .ROBLOSECURITY lengkap (httpOnly/secure/SameSite) + pengaman skip otomatis sisa target jika cookie bot mengembalikan HTTP 401."
+    "changelog": "v2.6.16 Skip Cepat Cookie 401 & Auto-Rotasi Proxy Putus (ERR_CONNECTION_CLOSED):\n- Skip Cepat HTTP 401: Jika cookie bot <13 sudah logout/expired (401) saat cek status atau API add, langsung dilewati tanpa membuka Chrome sia-sia.\n- Auto-Rotasi Proxy Putus di Chrome: Jika proxy residential terputus (net::ERR_CONNECTION_CLOSED / Timeout), proxy langsung masuk cooldown 90s dan sisa target otomatis diulang lewat proxy sehat berikutnya."
 }
