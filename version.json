@@ -1,7 +1,7 @@
 {
-    "version": "2.6.13",
+    "version": "2.6.14",
     "release_date": "2026-12-06",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.13/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.14/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.13 Proxy Pool (proxies.txt) + Paralel Add Friend Bot <13 + Reuse 1 Chrome/Bot:\n- Dukungan Proxy Pool HTTP (proxies.txt) dengan UI pengaturan baru di Tab 2 (centang Pakai Proxy, jumlah Worker Paralel, tombol Buka proxies.txt, dan opsi Hanya Add Bot <13 Ber-Pet).\n- Sticky 1 Proxy per Bot <13 dengan auto-cooldown & rotasi proxy otomatis saat terkena HTTP 429 / ProxyError.\n- Paralel Multi-Worker di Preflight Tahap 4/6 + Reuse 1 Sesi Stealth Chrome per Bot (_browser_add_friends_batch) untuk seluruh target yang belum berteman sehingga jauh lebih cepat dan hemat RAM."
+    "changelog": "v2.6.14 Fix EU GDPR Cookie Banner ('Accept All') & Deteksi Respon Add Friend pada Proxy EU:\n- Menutup otomatis banner cookie EU ('Accept All', 'Alle akzeptieren', 'Tout accepter', 'Aceptar todo', 'Terima Semua') sebelum klik Add Friend agar klik pada target pertama dan berikutnya tidak terhalang popup cookie.\n- Menambahkan verifikasi langsung respon HTTP request-friendship (200/403/429) serta label multi-bahasa (Jerman/Rusia/Add Connection) agar status Pending & alasan gagal terlihat jelas di log."
 }
