@@ -1,7 +1,7 @@
 {
-    "version": "2.6.11",
+    "version": "2.6.12",
     "release_date": "2026-12-06",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.11/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.12/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.11 Auto-Heal WEAO RDD Launcher Config & Direct RobloxPlayerBeta Fallback:\n- Auto-Heal weblauncher configuration.json sebelum setiap launch: Mengisi dan menjaga client.roblox_path, client.versions_dir, client.bootstrapper_hash (version-a6be0dc9d0dd480e / 0.749.0.7491426), client.exploit_sync (Potassium), serta bootstrapper_enabled=false agar WEAO RDD Launcher tidak lagi gagal 'os error 2' / 'No Roblox client detected'.\n- Direct Fallback Launch: Jika protocol handler weblauncher gagal terbuka, _launch_pc_roblox otomatis fallback meluncurkan RobloxPlayerBeta.exe valid (lengkap WebView2Loader.dll & versi Potassium) secara langsung."
+    "changelog": "v2.6.12 Invite Private Server Otomatis untuk Bot <13 (Server Members Whitelist):\n- Preflight Tahap 6/6 & _ensure_mutual_friendship: Bot <13 kini otomatis menambahkan seluruh Akun Target (Main) ke Server Members / Invite Private Server masing-masing (_ensure_bot_vip_whitelist dengan friendsAllowed=True & usersToAdd) sehingga akun target bebas Error 524 saat join PS bot <13."
 }
