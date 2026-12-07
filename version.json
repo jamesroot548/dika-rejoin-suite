@@ -1,7 +1,7 @@
 {
-    "version": "2.6.14",
+    "version": "2.6.15",
     "release_date": "2026-12-06",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.14/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.15/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.14 Fix EU GDPR Cookie Banner ('Accept All') & Deteksi Respon Add Friend pada Proxy EU:\n- Menutup otomatis banner cookie EU ('Accept All', 'Alle akzeptieren', 'Tout accepter', 'Aceptar todo', 'Terima Semua') sebelum klik Add Friend agar klik pada target pertama dan berikutnya tidak terhalang popup cookie.\n- Menambahkan verifikasi langsung respon HTTP request-friendship (200/403/429) serta label multi-bahasa (Jerman/Rusia/Add Connection) agar status Pending & alasan gagal terlihat jelas di log."
+    "changelog": "v2.6.15 Optimasi Proxy Residential Indonesia (Evomi Auto-HTTP, Hemat Bandwidth 80%, & Pengaman 401):\n- Auto-konversi proxy Evomi SOCKS5 (:1002) ke HTTP (:1000) otomatis di parser proxies.txt.\n- Pemblokiran aset berat (gambar/font/media non-captcha) di Stealth Chrome saat memakai proxy sehingga loading profil lewat proxy residential Indonesia jauh lebih cepat & hemat kuota bandwidth.\n- Atribut cookie .ROBLOSECURITY lengkap (httpOnly/secure/SameSite) + pengaman skip otomatis sisa target jika cookie bot mengembalikan HTTP 401."
 }
