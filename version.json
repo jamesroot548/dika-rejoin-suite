@@ -1,7 +1,7 @@
 {
-    "version": "2.6.17",
+    "version": "2.6.18",
     "release_date": "2026-12-07",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.17/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.18/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.17 Revert Penuh ke Engine Stabil v2.6.12 (Tanpa Proxy):\n- Mengembalikan seluruh alur Add Friend Bot <13, Stealth Chrome Engine, dan UI Tab 2 persis seperti v2.6.12 (menghapus fitur proxy/paralel v2.6.13-v2.6.16 agar cookie bot aman dari invalidasi region IP Roblox).\n- Seluruh perbaikan v2.6.10-v2.6.12 tetap aktif: Auto-Kick Freeze Loading Save Adopt Me, Auto-Heal WEAO RDD Launcher versi Potassium, dan Invite Private Server Bot <13."
+    "changelog": "v2.6.18 Optimasi Add Friend Bot <13 Khusus IP Lokal (Skip Pending, Skip 401/403, & Reuse 1 Chrome/Bot):\n- Skip RequestSent (Pending): Bot <13 yang sudah mengirim permintaan pertemanan tidak lagi diulang atau dibuka Chrome-nya setiap Preflight.\n- Auto-Skip & Bersihkan Cache Cookie Mati (HTTP 401/403): Cookie bot yang sudah logout/moderated langsung dilewati tanpa membuka Chrome serta otomatis dibersihkan dari preflight_cache.json.\n- Reuse 1 Sesi Chrome per Bot (_browser_add_friends_batch): Seluruh target NotFriends milik 1 bot diproses dalam 1 sesi Stealth Chrome (tanpa buka-tutup berkali-kali), dilengkapi verifikasi auth di browser & perbaikan selector tombol Add/Unfriend."
 }
