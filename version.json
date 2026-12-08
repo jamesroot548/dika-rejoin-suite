@@ -1,7 +1,7 @@
 {
-    "version": "2.6.18",
-    "release_date": "2026-12-07",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.18/Dika_Rejoin_All_In_One.exe",
+    "version": "2.6.19",
+    "release_date": "2026-12-08",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.19/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.18 Optimasi Add Friend Bot <13 Khusus IP Lokal (Skip Pending, Skip 401/403, & Reuse 1 Chrome/Bot):\n- Skip RequestSent (Pending): Bot <13 yang sudah mengirim permintaan pertemanan tidak lagi diulang atau dibuka Chrome-nya setiap Preflight.\n- Auto-Skip & Bersihkan Cache Cookie Mati (HTTP 401/403): Cookie bot yang sudah logout/moderated langsung dilewati tanpa membuka Chrome serta otomatis dibersihkan dari preflight_cache.json.\n- Reuse 1 Sesi Chrome per Bot (_browser_add_friends_batch): Seluruh target NotFriends milik 1 bot diproses dalam 1 sesi Stealth Chrome (tanpa buka-tutup berkali-kali), dilengkapi verifikasi auth di browser & perbaikan selector tombol Add/Unfriend."
+    "changelog": "v2.6.19 Engine Rotator Standby & Auto-Start Hanya Jika Mencapai Minimal 100 Akun:\n- Menghapus jeda standby tetap 30 detik yang langsung memutar siklus baru meskipun bot target sedikit.\n- Menambahkan batas Minimal Akun (default 100, dapat diubah di Tab 1 & Tab 2): Engine Standby antar siklus maupun Auto-Start Rotator kini hanya otomatis berjalan ketika jumlah bot pemilik pet target >= 100 akun (menampilkan progres X/100 Akun di status bar & HUD)."
 }
