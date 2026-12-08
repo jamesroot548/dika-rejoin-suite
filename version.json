@@ -1,7 +1,7 @@
 {
-    "version": "2.6.19",
+    "version": "2.6.20",
     "release_date": "2026-12-08",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.19/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.20/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.19 Engine Rotator Standby & Auto-Start Hanya Jika Mencapai Minimal 100 Akun:\n- Menghapus jeda standby tetap 30 detik yang langsung memutar siklus baru meskipun bot target sedikit.\n- Menambahkan batas Minimal Akun (default 100, dapat diubah di Tab 1 & Tab 2): Engine Standby antar siklus maupun Auto-Start Rotator kini hanya otomatis berjalan ketika jumlah bot pemilik pet target >= 100 akun (menampilkan progres X/100 Akun di status bar & HUD)."
+    "changelog": "v2.6.20 Auto-Refresh W Service di Tab 1 (30s) & Perbaikan Hitung Target Auto-Start:\n- Auto-Refresh Berkala Saat Idle: Saat aplikasi Standby di Tab 1, W Service TrackStats kini otomatis me-refresh data pet & antrean setiap 30 detik tanpa perlu klik SYNC WSERVICE manual.\n- Fix Hitungan Auto-Start (>= 100 Akun): _get_active_target_clones_for_rotator pada mode Main Join PS Bot kini menghitung seluruh bot pemilik pet aktif (tidak lagi tertahan oleh filter tampilan tabel Hanya IN-GAME / Valid AccOps)."
 }
