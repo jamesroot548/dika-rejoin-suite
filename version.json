@@ -1,7 +1,7 @@
 {
-    "version": "2.6.20",
+    "version": "2.6.21",
     "release_date": "2026-12-08",
-    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.20/Dika_Rejoin_All_In_One.exe",
+    "download_url": "https://github.com/jamesroot548/dika-rejoin-suite/releases/download/v2.6.21/Dika_Rejoin_All_In_One.exe",
     "mandatory": false,
-    "changelog": "v2.6.20 Auto-Refresh W Service di Tab 1 (30s) & Perbaikan Hitung Target Auto-Start:\n- Auto-Refresh Berkala Saat Idle: Saat aplikasi Standby di Tab 1, W Service TrackStats kini otomatis me-refresh data pet & antrean setiap 30 detik tanpa perlu klik SYNC WSERVICE manual.\n- Fix Hitungan Auto-Start (>= 100 Akun): _get_active_target_clones_for_rotator pada mode Main Join PS Bot kini menghitung seluruh bot pemilik pet aktif (tidak lagi tertahan oleh filter tampilan tabel Hanya IN-GAME / Valid AccOps)."
+    "changelog": "v2.6.21 Fix Tab Roblox Tidak Terbuka (Update Versi Potassium 2.7.2 & Proteksi AUTO-CLEAN):\n- Fix Deteksi Versi Potassium Terbaru (version-70bb79661b974de9 / 0.750.0.7502041): _find_best_roblox_beta_exe dan _auto_optimize_weblauncher_config kini membaca .wl_version langsung di root weblauncher\\core\\roblox agar tidak lagi salah me-rollback ke versi lama 0.748.\n- Proteksi Tab Baru dari AUTO-CLEAN: _cleanup_orphan_roblox_windows(force_all=False) kini hanya mengecek proses RobloxPlayerBeta yang usianya >= 35 detik (tidak lagi membunuh weblauncher atau tab baru yang sedang proses launch dari worker lain)."
 }
